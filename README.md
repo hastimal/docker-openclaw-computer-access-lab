@@ -1,2 +1,2 @@
 # docker-openclaw-computer-access-lab
-Reproducible AI agent security lab comparing Docker containers, Docker Sandboxes, and Docker Hardened Images (DHI) using OpenClaw with autonomous computer access.
+How Docker Sandboxes and Docker Hardened Images work together to secure a general-purpose autonomous AI agent.
